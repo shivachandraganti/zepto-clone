@@ -1,0 +1,14 @@
+# Android/Gradle
+/.gradle
+/local.properties
+/.idea
+*.iml
+/build
+**/build
+/captures
+.externalNativeBuild
+.gradle
+.DS_Store
+
+# Optional: if you use Firebase
+# google-services.json
